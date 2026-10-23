@@ -2,6 +2,8 @@ import time
 from datetime import datetime
 from telegram_bot import analyze_and_send
 
+import utils.transport
+import utils.session
 def run_bot():
     print("🚀 Bot Started. Scanning market automatically...")
     while True:
